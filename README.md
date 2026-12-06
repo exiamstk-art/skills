@@ -60,8 +60,6 @@ npx skills add anthropics/skills --skill pdf --skill docx        # pick skills, 
 npx skills add anthropics/skills --skill frontend-design -a claude-code -y
 ```
 
-The list also contains `template-skill` from `template/`. It is a starting point for writing your own skill, not a skill to install.
-
 ## Claude.ai
 
 These example skills are all already available to paid plans in Claude.ai. 
