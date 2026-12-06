@@ -50,6 +50,18 @@ Alternatively, directly install either Plugin via:
 
 After installing the plugin, you can use the skill by just mentioning it. For instance, if you install the `document-skills` plugin from the marketplace, you can ask Claude Code to do something like: "Use the PDF skill to extract the form fields from `path/to/some-file.pdf`"
 
+## Other agents (skills CLI)
+
+The [`skills`](https://github.com/vercel-labs/skills) CLI (Node.js 22+) installs individual skills from this repository into Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents:
+
+```bash
+npx skills add anthropics/skills --list                          # show available skills
+npx skills add anthropics/skills --skill pdf --skill docx        # pick skills, choose agents interactively
+npx skills add anthropics/skills --skill frontend-design -a claude-code -y
+```
+
+The list also contains `template-skill` from `template/`. It is a starting point for writing your own skill, not a skill to install.
+
 ## Claude.ai
 
 These example skills are all already available to paid plans in Claude.ai. 
